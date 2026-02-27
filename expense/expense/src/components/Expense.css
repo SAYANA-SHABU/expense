@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5; /* Soft neutral background */
+  color: #333;
+}
+
+.expense-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.expense-card {
+  background-color: #fff; /* White card for contrast */
+  border-radius: 12px;
+  padding: 40px 30px;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* subtle shadow */
+  text-align: center;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.expense-card h2 {
+  margin-bottom: 30px;
+  font-weight: 600;
+  font-size: 24px;
+  color: #2c3e50; /* professional dark gray */
+}
+
+.expense-form input,
+.expense-form select {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #fafafa; /* subtle neutral input */
+}
+
+.expense-form input:focus,
+.expense-form select:focus {
+  border-color: #999;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.expense-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2c3e50; /* dark gray button */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.expense-form button:hover {
+  background-color: #1f2a38; /* slightly darker on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .expense-card {
+    padding: 30px 20px;
+  }
+
+  .expense-card h2 {
+    font-size: 20px;
+  }
+}
